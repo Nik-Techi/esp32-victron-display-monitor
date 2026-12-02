@@ -9,7 +9,7 @@ A compact, low-power **solar telemetry dashboard** for Victron Energy SmartSolar
 An **ESP32-C3** passively listens to Victron's encrypted **BLE Instant Readout** advertisements, decrypts them locally via AES-128-CTR, and renders live **Solar → Battery → Load** power flow on a **0.91" 128×32 OLED display** as well as a built-in **Web Dashboard** (`http://victron.local`).
 
 <p align="center">
-  <img src="docs/images/victron_mppt_setup.png" alt="Victron SmartSolar MPPT with ESP32-C3 and OLED Display" width="560">
+  <img src="docs/images/victron_mppt_75_15.png" alt="Victron Energy SmartSolar MPPT 75/15 Charge Controller" width="380">
 </p>
 
 > [!NOTE]
@@ -138,13 +138,13 @@ drawLoadBulb(100, 0, loadActive);
   <img src="docs/images/oled_preview.png" alt="128x32 OLED Display Preview showing Solar, Battery, and Load" width="640">
 </p>
 
-### ESP32-C3 + OLED Hardware
+### Hardware Components
 
 <p align="center">
-  <img src="docs/images/esp32_oled_hardware.png" alt="ESP32-C3 SuperMini wired to 0.91 inch SSD1306 OLED" width="560">
+  <img src="docs/images/esp32_c3_supermini.png" alt="ESP32-C3 SuperMini Board" width="280">
+  &nbsp;&nbsp;
+  <img src="docs/images/oled_091_module.jpg" alt="0.91 inch 128x32 SSD1306 I2C OLED Module" width="280">
 </p>
-
----
 
 ## 6. Repository Structure
 
@@ -152,8 +152,9 @@ drawLoadBulb(100, 0, loadActive);
 ESP32-Victron/
 ├── docs/
 │   └── images/
-│       ├── victron_mppt_setup.png
-│       ├── esp32_oled_hardware.png
+│       ├── victron_mppt_75_15.png
+│       ├── esp32_c3_supermini.png
+│       ├── oled_091_module.jpg
 │       └── oled_preview.png
 ├── src/
 │   ├── main.cpp              # Wi-Fi / Captive Portal, OTA, 80 MHz Eco loop
